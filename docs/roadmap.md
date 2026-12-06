@@ -169,7 +169,8 @@ objects left behind.
 - `helm lint` and `helm template` in CI.
 
 Done when: the homelab runs the chart through Flux and the nightly job
-succeeds.
+succeeds. Done: the nightly runs succeed, about 70 s each, with no failed
+jobs in the history.
 
 ## M6: End-to-end test in CI
 
