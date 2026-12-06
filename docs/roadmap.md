@@ -197,4 +197,5 @@ Done when: the e2e job runs on every pull request and passes. Done on
 - Tag v0.1.0 and switch the homelab to the released chart.
 
 Done when: a fresh cluster can install the chart from the OCI registry
-without a pull secret.
+without a pull secret. Done on 2026-12-06: v0.1.0 released, and the homelab
+installs the chart from the OCI registry without a pull secret.
